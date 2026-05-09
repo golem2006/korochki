@@ -11,19 +11,21 @@ require_once('config.php');
 
 if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     $login = $_POST['login'];
-    if (!(strlen($login) >= 6 && preg_match('/^[a-zA-Z0-9]+$/', $login))) {
-        header('Location: ../index.php?err=Логин: латиница и цифры, мин. 6 символов');
-        exit;
-    }
+    
     $passw = $_POST['passw'];
-    if (strlen($passw) < 8) {
-        header('Location: ../index.php?err=Пароль: мин. 8 символов');
-        exit;
-    }
     
     if ($login == 'Admin' && $passw == 'KorokNET') {
         $_SESSION['login'] = 'admin';
         header('Location: ../admin.php');
+        exit;
+    }
+
+    if (!(strlen($login) >= 6 && preg_match('/^[a-zA-Z0-9]+$/', $login))) { // Валидация после проверки на админа
+        header('Location: ../index.php?err=Логин: латиница и цифры, мин. 6 символов');
+        exit;
+    }
+    if (strlen($passw) < 8) {
+        header('Location: ../index.php?err=Пароль: мин. 8 символов');
         exit;
     }
 

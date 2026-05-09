@@ -24,8 +24,8 @@ $requests = $requestsResult->fetch_assoc();
     <header class="col">
         <h1>Корочки.есть</h1>
         <nav class="row">
-            <a href="#">Просмотр заявок</a>
-            <a href="request.php">Создать заявку</a>
+            <a href="requests.php">Просмотр заявок</a>
+            <a href="#">Создать заявку</a>
             <div class='right'>
                 <?php
                 echo htmlspecialchars($_SESSION['login']);

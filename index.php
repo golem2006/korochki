@@ -33,11 +33,11 @@ if (isset($_SESSION['userId'])) {
             <input type="submit" value="Войти">
         </form>
         <p class="err">
-        <?php
-        if (isset($_GET['err'])) {
-            echo htmlspecialchars($_GET['err']);
-        }
-        ?>
+            <?php // Вывод ошибок
+            if (isset($_GET['err'])) {
+                echo htmlspecialchars($_GET['err']);
+            }
+            ?>
         </p>
         <div class="row"><p class="switch" data-bool="0">Есть аккаунт? </p><span class="switchBtn">Войти</span></div>
     </main>
