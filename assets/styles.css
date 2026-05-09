@@ -1,0 +1,68 @@
+html, body {
+    padding: 0;
+    margin: 0;
+}
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-between; */
+    padding: 0 15vw;
+    background-color: beige;
+    font-family: 'Courier New', Courier, monospace;
+    min-height: 100vh;
+}
+footer {
+    margin-top: auto;
+}
+.hide, .col .hide, .row .hide, .col.hide, .row.hide {
+    display: none;
+}
+.row {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+}
+.col {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.form {
+    padding: 25px;
+    background-color: rgb(195, 25, 25);
+    border-radius: 20px;
+    width: 30vw;
+    justify-self: center;
+}
+.form input {
+    padding: 5px;
+    border-radius: 5px;
+}
+.switchBtn {
+    cursor: pointer;
+    color: #006e49;
+    font-weight: 600;
+}
+.err {
+    color: red;
+    text-align: center;
+}
+.right {
+    margin-left: auto;
+}
+nav a {
+    text-decoration: none;
+    color: #006e49;
+}
+nav a:hover {
+    text-decoration: underline;
+    opacity: 0.8;
+}
+.requests p {
+    background-color: rgb(121, 121, 121);
+    color: beige;
+    padding: 15px 35px;
+    border-radius: 10px;
+    font-weight: 600;
+}
